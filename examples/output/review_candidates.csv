@@ -1,0 +1,79 @@
+review_id,match_id,start_timestamp,end_timestamp,category,reason,priority,min_confidence,source_rows,event_ids,status
+4d7bbbe1effc75b72147,M001,2026-01-01 00:00:02+00:00,2026-01-01 00:00:02+00:00,upstream_action,upstream label requires human confirmation,low,0.822,[65],"[""M001-2""]",pending_human_review
+37e08ed0dba4f7147224,M001,2026-01-01 00:00:04+00:00,2026-01-01 00:00:04+00:00,boundary,reported position outside illustrative boundary,medium,0.941,[80],"[""M001-3""]",pending_human_review
+f79fd0be178dcab6821a,M001,2026-01-01 00:00:04+00:00,2026-01-01 00:00:04+00:00,upstream_action,upstream label requires human confirmation,low,0.941,[80],"[""M001-3""]",pending_human_review
+c68535b75ff830dd5c5b,M001,2026-01-01 00:00:06+00:00,2026-01-01 00:00:08+00:00,possible_duplicate_score,similar score reports close in time,medium,0.817,"[38, 40]","[""M001-4"", ""M001-5""]",pending_human_review
+b6efe063911032438153,M001,2026-01-01 00:00:10+00:00,2026-01-01 00:00:10+00:00,low_confidence,report below confidence threshold,medium,0.25,[91],"[""M001-6""]",pending_human_review
+6352ad07f7619fff71bd,M001,2026-01-01 00:00:10+00:00,2026-01-01 00:00:10+00:00,upstream_action,upstream label requires human confirmation,low,0.25,[91],"[""M001-6""]",pending_human_review
+bd1ab1ea2aa8a8420d0b,M001,2026-01-01 00:00:14+00:00,2026-01-01 00:00:14+00:00,missing_position,position not available,low,0.874,[27],"[""M001-8""]",pending_human_review
+831c7bf5a03dba39bfef,M001,2026-01-01 00:00:10+00:00,2026-01-01 00:00:14+00:00,sequence_gap,1 sequence numbers missing,medium,0.25,"[27, 91]","[""M001-6"", ""M001-8""]",pending_human_review
+33b78f3a69d2b1f28845,M001,2026-01-01 00:00:16+00:00,2026-01-01 00:00:16+00:00,upstream_action,upstream label requires human confirmation,low,0.873,[19],"[""M001-other""]",pending_human_review
+35a8f3f93b94ade429af,M001,2026-01-01 00:00:16+00:00,2026-01-01 00:00:16+00:00,upstream_action,upstream label requires human confirmation,low,0.873,[24],"[""M001-9""]",pending_human_review
+1b270b5e964b24901cd2,M001,2026-01-01 00:00:16+00:00,2026-01-01 00:00:16+00:00,conflicting_reports,same sequence has inconsistent reports,high,0.873,"[19, 24]","[""M001-9"", ""M001-other""]",pending_human_review
+afbdcaa056d786c6e87e,M001,2026-01-01 00:00:14+00:00,2026-01-01 00:00:16+00:00,scoreboard,score change differs from reported points,high,0.873,"[24, 27]","[""M001-8"", ""M001-9""]",pending_human_review
+ddb1d12086888276c40e,M001,2026-01-01 00:00:16+00:00,2026-01-01 00:00:18+00:00,scoreboard,score change differs from reported points,high,0.753,"[24, 36]","[""M001-10"", ""M001-9""]",pending_human_review
+931dd4e19b68d93658c6,M001,2026-01-01 00:00:20+00:00,2026-01-01 00:00:20+00:00,expired_clock,action reported at or after clock expiration,high,0.839,[85],"[""M001-11""]",pending_human_review
+7651426b7f0d795d635f,M001,2026-01-01 00:00:20+00:00,2026-01-01 00:00:20+00:00,upstream_action,upstream label requires human confirmation,low,0.839,[85],"[""M001-11""]",pending_human_review
+fc52ae857c9ac8da2403,M001,2026-01-01 00:00:20+00:00,2026-01-01 00:00:24+00:00,sequence_gap,1 sequence numbers missing,medium,0.839,"[56, 85]","[""M001-11"", ""M001-13""]",pending_human_review
+ff1be420fd8ec9125e62,M001,2026-01-01 00:00:26+00:00,2026-01-01 00:00:26+00:00,upstream_action,upstream label requires human confirmation,low,0.772,[76],"[""M001-14""]",pending_human_review
+480eabfbc2ae80a93692,M001,2026-01-01 00:00:28+00:00,2026-01-01 00:00:28+00:00,upstream_action,upstream label requires human confirmation,low,0.837,[30],"[""M001-15""]",pending_human_review
+689b0f783ddffaa31a0c,M001,2026-01-01 00:00:30+00:00,2026-01-01 00:00:30+00:00,upstream_action,upstream label requires human confirmation,low,0.843,[73],"[""M001-16""]",pending_human_review
+e2ff35d715278fd42917,M001,2026-01-01 00:00:32+00:00,2026-01-01 00:00:32+00:00,upstream_action,upstream label requires human confirmation,low,0.841,[70],"[""M001-17""]",pending_human_review
+8bcaa18f42701c9ef68b,M001,2026-01-01 00:00:34+00:00,2026-01-01 00:00:34+00:00,upstream_action,upstream label requires human confirmation,low,0.895,[64],"[""M001-18""]",pending_human_review
+8391044a0c3833eca3f5,M001,2026-01-01 00:00:36+00:00,2026-01-01 00:00:36+00:00,upstream_action,upstream label requires human confirmation,low,0.856,[66],"[""M001-19""]",pending_human_review
+76d6df63634625ce6f25,M001,2026-01-01 00:00:42+00:00,2026-01-01 00:00:42+00:00,upstream_action,upstream label requires human confirmation,low,0.782,[49],"[""M001-22""]",pending_human_review
+c5194701506c61258e04,M001,2026-01-01 00:00:44+00:00,2026-01-01 00:00:44+00:00,upstream_action,upstream label requires human confirmation,low,0.887,[6],"[""M001-23""]",pending_human_review
+7427a24d88f32f6c4355,M001,2026-01-01 00:00:46+00:00,2026-01-01 00:00:46+00:00,upstream_action,upstream label requires human confirmation,low,0.973,[59],"[""M001-24""]",pending_human_review
+df846c59ddfe26d07acd,M001,2026-01-01 00:00:48+00:00,2026-01-01 00:00:48+00:00,upstream_action,upstream label requires human confirmation,low,0.904,[46],"[""M001-25""]",pending_human_review
+3320d1b5b78e6cd81a17,M001,2026-01-01 00:00:50+00:00,2026-01-01 00:00:50+00:00,upstream_action,upstream label requires human confirmation,low,0.849,[51],"[""M001-26""]",pending_human_review
+ddd02443bd3c21eb9944,M001,2026-01-01 00:00:52+00:00,2026-01-01 00:00:52+00:00,upstream_action,upstream label requires human confirmation,low,0.862,[78],"[""M001-27""]",pending_human_review
+327e1aaa48640882feb5,M001,2026-01-01 00:00:54+00:00,2026-01-01 00:00:54+00:00,upstream_action,upstream label requires human confirmation,low,0.93,[4],"[""M001-28""]",pending_human_review
+c3a4459d455d26d81f77,M001,2026-01-01 00:00:56+00:00,2026-01-01 00:00:56+00:00,upstream_action,upstream label requires human confirmation,low,0.779,[55],"[""M001-29""]",pending_human_review
+76f38151c0618c2dc141,M002,2026-01-01 00:15:02+00:00,2026-01-01 00:15:02+00:00,upstream_action,upstream label requires human confirmation,low,0.875,[34],"[""M002-2""]",pending_human_review
+79558c52a2ab53326824,M002,2026-01-01 00:15:04+00:00,2026-01-01 00:15:04+00:00,boundary,reported position outside illustrative boundary,medium,0.974,[89],"[""M002-3""]",pending_human_review
+c7224f3cff517dde57ec,M002,2026-01-01 00:15:04+00:00,2026-01-01 00:15:04+00:00,upstream_action,upstream label requires human confirmation,low,0.974,[89],"[""M002-3""]",pending_human_review
+bf34187a3aa1c5a82f37,M002,2026-01-01 00:15:06+00:00,2026-01-01 00:15:08+00:00,possible_duplicate_score,similar score reports close in time,medium,0.753,"[9, 33]","[""M002-4"", ""M002-5""]",pending_human_review
+7b2c7d543a9a5ec67992,M002,2026-01-01 00:15:10+00:00,2026-01-01 00:15:10+00:00,low_confidence,report below confidence threshold,medium,0.25,[28],"[""M002-6""]",pending_human_review
+cf068c5dd17cd45ef35c,M002,2026-01-01 00:15:10+00:00,2026-01-01 00:15:10+00:00,upstream_action,upstream label requires human confirmation,low,0.25,[28],"[""M002-6""]",pending_human_review
+098ba923a02b2a1147ab,M002,2026-01-01 00:15:14+00:00,2026-01-01 00:15:14+00:00,missing_position,position not available,low,0.978,[26],"[""M002-8""]",pending_human_review
+acd6f1a848af4c056670,M002,2026-01-01 00:15:10+00:00,2026-01-01 00:15:14+00:00,sequence_gap,1 sequence numbers missing,medium,0.25,"[26, 28]","[""M002-6"", ""M002-8""]",pending_human_review
+5b72b3df0fd8eb52ebe0,M002,2026-01-01 00:15:16+00:00,2026-01-01 00:15:16+00:00,conflicting_reports,same sequence has inconsistent reports,high,0.978,"[43, 95]","[""M002-9"", ""M002-other""]",pending_human_review
+0de6200eb628c7d76af0,M002,2026-01-01 00:15:14+00:00,2026-01-01 00:15:16+00:00,scoreboard,score change differs from reported points,high,0.978,"[26, 95]","[""M002-8"", ""M002-9""]",pending_human_review
+62e0761948f1bbe906e1,M002,2026-01-01 00:15:16+00:00,2026-01-01 00:15:18+00:00,scoreboard,score change differs from reported points,high,0.874,"[22, 95]","[""M002-10"", ""M002-9""]",pending_human_review
+0fe299426cce945a831c,M002,2026-01-01 00:15:20+00:00,2026-01-01 00:15:20+00:00,expired_clock,action reported at or after clock expiration,high,0.889,[52],"[""M002-11""]",pending_human_review
+ae18b62672a81c55ee75,M002,2026-01-01 00:15:20+00:00,2026-01-01 00:15:20+00:00,upstream_action,upstream label requires human confirmation,low,0.889,[52],"[""M002-11""]",pending_human_review
+5cebf2e4491e73e6f20b,M002,2026-01-01 00:15:20+00:00,2026-01-01 00:15:24+00:00,sequence_gap,1 sequence numbers missing,medium,0.875,"[52, 83]","[""M002-11"", ""M002-13""]",pending_human_review
+e500fe732f99af52cfe9,M002,2026-01-01 00:15:26+00:00,2026-01-01 00:15:26+00:00,upstream_action,upstream label requires human confirmation,low,0.943,[42],"[""M002-14""]",pending_human_review
+84b0f88f13e12cf4bd1d,M002,2026-01-01 00:15:30+00:00,2026-01-01 00:15:30+00:00,upstream_action,upstream label requires human confirmation,low,0.799,[72],"[""M002-16""]",pending_human_review
+658249764228be20270e,M002,2026-01-01 00:15:34+00:00,2026-01-01 00:15:34+00:00,upstream_action,upstream label requires human confirmation,low,0.865,[39],"[""M002-18""]",pending_human_review
+cab140b43b3b801f5e3c,M002,2026-01-01 00:15:36+00:00,2026-01-01 00:15:36+00:00,upstream_action,upstream label requires human confirmation,low,0.981,[77],"[""M002-19""]",pending_human_review
+056d8a49ddf09f8f0fe9,M002,2026-01-01 00:15:40+00:00,2026-01-01 00:15:40+00:00,upstream_action,upstream label requires human confirmation,low,0.933,[63],"[""M002-21""]",pending_human_review
+0c94d6bc180183e5e81d,M002,2026-01-01 00:15:42+00:00,2026-01-01 00:15:42+00:00,upstream_action,upstream label requires human confirmation,low,0.777,[48],"[""M002-22""]",pending_human_review
+26eeae6db4d91ba1a472,M002,2026-01-01 00:15:44+00:00,2026-01-01 00:15:44+00:00,upstream_action,upstream label requires human confirmation,low,0.876,[17],"[""M002-23""]",pending_human_review
+7498d1e59d1cb5b3904b,M002,2026-01-01 00:15:46+00:00,2026-01-01 00:15:46+00:00,upstream_action,upstream label requires human confirmation,low,0.757,[50],"[""M002-24""]",pending_human_review
+f434e43e042b005bafd5,M002,2026-01-01 00:15:48+00:00,2026-01-01 00:15:48+00:00,upstream_action,upstream label requires human confirmation,low,0.795,[1],"[""M002-25""]",pending_human_review
+dc492bb844f43deecaa3,M003,2026-01-01 00:30:02+00:00,2026-01-01 00:30:02+00:00,upstream_action,upstream label requires human confirmation,low,0.941,[96],"[""M003-2""]",pending_human_review
+c2ef1eaf0079d87221a1,M003,2026-01-01 00:30:04+00:00,2026-01-01 00:30:04+00:00,boundary,reported position outside illustrative boundary,medium,0.781,[20],"[""M003-3""]",pending_human_review
+8720be7f54061e662e22,M003,2026-01-01 00:30:04+00:00,2026-01-01 00:30:04+00:00,upstream_action,upstream label requires human confirmation,low,0.781,[20],"[""M003-3""]",pending_human_review
+f875034b6c9ea13e2712,M003,2026-01-01 00:30:06+00:00,2026-01-01 00:30:08+00:00,possible_duplicate_score,similar score reports close in time,medium,0.773,"[41, 62]","[""M003-4"", ""M003-5""]",pending_human_review
+5c263b2a3cc48508f8bb,M003,2026-01-01 00:30:10+00:00,2026-01-01 00:30:10+00:00,low_confidence,report below confidence threshold,medium,0.25,[37],"[""M003-6""]",pending_human_review
+dccf79c7dd186c09bef9,M003,2026-01-01 00:30:10+00:00,2026-01-01 00:30:10+00:00,upstream_action,upstream label requires human confirmation,low,0.25,[37],"[""M003-6""]",pending_human_review
+60f523270187a79859c6,M003,2026-01-01 00:30:14+00:00,2026-01-01 00:30:14+00:00,missing_position,position not available,low,0.756,[86],"[""M003-8""]",pending_human_review
+6c85d555bca4caf28540,M003,2026-01-01 00:30:14+00:00,2026-01-01 00:30:14+00:00,upstream_action,upstream label requires human confirmation,low,0.756,[86],"[""M003-8""]",pending_human_review
+905c4b0693bda709e219,M003,2026-01-01 00:30:10+00:00,2026-01-01 00:30:14+00:00,sequence_gap,1 sequence numbers missing,medium,0.25,"[37, 86]","[""M003-6"", ""M003-8""]",pending_human_review
+c093bc047d96f079fa21,M003,2026-01-01 00:30:14+00:00,2026-01-01 00:30:16+00:00,scoreboard,score change differs from reported points,high,0.756,"[14, 86]","[""M003-8"", ""M003-9""]",pending_human_review
+c2276341a54ebcc84db2,M003,2026-01-01 00:30:16+00:00,2026-01-01 00:30:16+00:00,conflicting_reports,same sequence has inconsistent reports,high,0.977,"[14, 31]","[""M003-9"", ""M003-other""]",pending_human_review
+fe7d44e0889fc962a58d,M003,2026-01-01 00:30:16+00:00,2026-01-01 00:30:18+00:00,scoreboard,score change differs from reported points,high,0.86,"[10, 14]","[""M003-10"", ""M003-9""]",pending_human_review
+13729bf4dbf82810194e,M003,2026-01-01 00:30:20+00:00,2026-01-01 00:30:20+00:00,expired_clock,action reported at or after clock expiration,high,0.782,[92],"[""M003-11""]",pending_human_review
+ffc7e4920957f9b4e77b,M003,2026-01-01 00:30:20+00:00,2026-01-01 00:30:20+00:00,upstream_action,upstream label requires human confirmation,low,0.782,[92],"[""M003-11""]",pending_human_review
+0f1eec181eaae06bdcd2,M003,2026-01-01 00:30:20+00:00,2026-01-01 00:30:24+00:00,sequence_gap,1 sequence numbers missing,medium,0.782,"[15, 92]","[""M003-11"", ""M003-13""]",pending_human_review
+455e88cf305d06a06797,M003,2026-01-01 00:30:28+00:00,2026-01-01 00:30:28+00:00,upstream_action,upstream label requires human confirmation,low,0.769,[69],"[""M003-15""]",pending_human_review
+b5aeebc44c3042b7e722,M003,2026-01-01 00:30:32+00:00,2026-01-01 00:30:32+00:00,upstream_action,upstream label requires human confirmation,low,0.815,[60],"[""M003-17""]",pending_human_review
+79a05ec71cc7cdfd48c6,M003,2026-01-01 00:30:34+00:00,2026-01-01 00:30:34+00:00,upstream_action,upstream label requires human confirmation,low,0.899,[12],"[""M003-18""]",pending_human_review
+338cadedb7277b7d73a8,M003,2026-01-01 00:30:38+00:00,2026-01-01 00:30:38+00:00,upstream_action,upstream label requires human confirmation,low,0.925,[58],"[""M003-20""]",pending_human_review
+66a2570122f3eb5ae381,M003,2026-01-01 00:30:40+00:00,2026-01-01 00:30:40+00:00,upstream_action,upstream label requires human confirmation,low,0.839,[93],"[""M003-21""]",pending_human_review
+7cc65ecdd0c7fa07e3eb,M003,2026-01-01 00:30:42+00:00,2026-01-01 00:30:42+00:00,upstream_action,upstream label requires human confirmation,low,0.932,[21],"[""M003-22""]",pending_human_review
+d804143ddc9cb3aac18f,M003,2026-01-01 00:30:44+00:00,2026-01-01 00:30:44+00:00,upstream_action,upstream label requires human confirmation,low,0.93,[94],"[""M003-23""]",pending_human_review
+70cabefe743a96fffa05,M003,2026-01-01 00:30:46+00:00,2026-01-01 00:30:46+00:00,upstream_action,upstream label requires human confirmation,low,0.794,[81],"[""M003-24""]",pending_human_review
+3679cad3b16e0a718e8a,M003,2026-01-01 00:30:50+00:00,2026-01-01 00:30:50+00:00,upstream_action,upstream label requires human confirmation,low,0.937,[71],"[""M003-26""]",pending_human_review
+ecb94fccf00f6b8e56d5,M003,2026-01-01 00:30:56+00:00,2026-01-01 00:30:56+00:00,upstream_action,upstream label requires human confirmation,low,0.953,[35],"[""M003-29""]",pending_human_review

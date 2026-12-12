@@ -1,0 +1,19 @@
+{
+  "ingested_records": 96,
+  "valid_records": 87,
+  "rejected_records": 9,
+  "duplicate_records": 3,
+  "exact_duplicates": 3,
+  "conflicting_ids": 0,
+  "review_candidates": 78,
+  "flagged_events": 66,
+  "missing_values": 9,
+  "low_confidence_records": 3,
+  "processing_seconds": 0.023486,
+  "reconciled": true,
+  "rejection_reasons": {
+    "invalid:timestamp": 3,
+    "missing:confidence": 3,
+    "duplicate_event_id": 3
+  }
+}
